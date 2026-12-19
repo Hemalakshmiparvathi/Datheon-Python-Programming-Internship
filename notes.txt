@@ -1,0 +1,5 @@
+Project Name: Automated File Organizer
+
+This is a sample document.
+Python File Organizer automatically organizes files
+into different folders based on file extensions.
